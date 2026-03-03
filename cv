@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV | Mohammed - Graphic Designer & Video Editor</title>
+  <meta name="description" content="سيرة ذاتية تفاعلية لمصمم جرافيك ومونتير فيديوهات إعلانية بخبرة 7 سنوات." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: rgba(255,255,255,.06);
+      --stroke: rgba(255,255,255,.10);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.70);
+      --accent: #7c5cff;
+      --accent2:#00d1ff;
+      --good:#29d17d;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 22px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Tajawal", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 15% 10%, rgba(124,92,255,.25), transparent 55%),
+        radial-gradient(900px 500px at 85% 20%, rgba(0,209,255,.18), transparent 55%),
+        radial-gradient(900px 500px at 60% 95%, rgba(41,209,125,.14), transparent 60%),
+        var(--bg);
+      color: var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:1120px; margin:0 auto; padding:28px 18px 44px}
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:12px; margin-bottom:18px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+    }
+    .dot{
+      width:14px; height:14px; border-radius:50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 6px rgba(124,92,255,.10);
+    }
+    .brand h1{margin:0; font-size:16px; letter-spacing:.2px}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px; border:1px solid var(--stroke);
+      border-radius:999px; background: rgba(255,255,255,.04);
+      color: var(--muted);
+      backdrop-filter: blur(10px);
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:18px;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .left{
+      padding:18px;
+      position:sticky; top:18px;
+      height: fit-content;
+    }
+    @media (max-width: 900px){
+      .left{position:relative; top:auto}
+    }
+
+    .avatar{
+      width:100%;
+      aspect-ratio: 1/1;
+      border-radius: 18px;
+      border:1px dashed rgba(255,255,255,.22);
+      display:grid; place-items:center;
+      color: rgba(255,255,255,.55);
+      background: rgba(255,255,255,.03);
+      overflow:hidden;
+    }
+    .avatar small{display:block; margin-top:6px; color: rgba(255,255,255,.45)}
+    .name{margin:14px 0 4px; font-size:26px; font-weight:800; letter-spacing:.2px}
+    .role{margin:0 0 10px; color: var(--muted); font-weight:500}
+    .meta{
+      display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 14px;
+    }
+    .tag{
+      font-size:13px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      color: rgba(255,255,255,.80);
+    }
+    .cta{
+      display:grid; gap:10px; margin-top:14px;
+    }
+    .btn{
+      display:flex; align-items:center; justify-content:center; gap:10px;
+      padding:12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      transition: .2s ease;
+      font-weight:700;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(124,92,255,.95), rgba(0,209,255,.70));
+      border: 1px solid rgba(255,255,255,.16);
+      color: #0b1020;
+    }
+    .btn:hover{transform: translateY(-1px); filter: brightness(1.05)}
+    .links{
+      margin-top:14px;
+      display:grid; gap:10px;
+    }
+    .linkRow{
+      display:flex; justify-content:space-between; align-items:center;
+      padding:10px 12px;
+      border-radius:14px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      color: rgba(255,255,255,.82);
+      font-size:14px;
+    }
+    .linkRow span{color: rgba(255,255,255,.55); font-weight:500}
+
+    .right{padding:18px}
+    .section{padding:16px; border-radius: 18px}
+    .section + .section{margin-top:14px}
+    .section h2{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.2px;
+      color: rgba(255,255,255,.78);
+    }
+    .headline{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:12px; margin-bottom:10px;
+    }
+    .headline h3{
+      margin:0;
+      font-size:28px;
+      font-weight:900;
+      line-height:1.1;
+      letter-spacing:.2px;
+    }
+    .sub{
+      margin:0; color: var(--muted);
+      max-width: 62ch;
+      line-height:1.8;
+      font-size:15px;
+    }
+    .kpis{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:10px;
+      margin-top:12px;
+    }
+    @media (max-width: 900px){
+      .kpis{grid-template-columns:1fr}
+    }
+    .kpi{
+      padding:12px;
+      border:1px solid var(--stroke);
+      border-radius:16px;
+      background: rgba(255,255,255,.03);
+    }
+    .kpi b{display:block; font-size:18px}
+    .kpi span{color: rgba(255,255,255,.58); font-size:13px}
+
+    .cols{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+    }
+    @media (max-width: 900px){
+      .cols{grid-template-columns:1fr}
+    }
+    .item{
+      padding:14px;
+      border-radius:16px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+    }
+    .item .row{
+      display:flex; justify-content:space-between; gap:10px; align-items:flex-start;
+    }
+    .item h4{margin:0; font-size:16px}
+    .item .when{color: rgba(255,255,255,.55); font-size:13px; white-space:nowrap}
+    .item p{margin:8px 0 0; color: rgba(255,255,255,.72); line-height:1.8; font-size:14px}
+    .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+    .badge{
+      font-size:12px; padding:7px 10px; border-radius:999px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.02);
+      color: rgba(255,255,255,.75);
+    }
+    .progress{
+      margin-top:10px;
+      height:10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.02);
+      overflow:hidden;
+    }
+    .bar{
+      height:100%;
+      width: var(--w, 60%);
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      border-radius:999px;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+    }
+    @media (max-width: 900px){
+      .projects{grid-template-columns:1fr}
+    }
+    .projTop{
+      display:flex; justify-content:space-between; align-items:center; gap:10px;
+      margin-bottom:8px;
+    }
+    .projTop a{
+      font-size:13px; color: rgba(255,255,255,.75);
+      border:1px solid var(--stroke);
+      padding:8px 10px;
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+    }
+    footer{
+      margin-top:16px;
+      color: rgba(255,255,255,.55);
+      font-size:13px;
+      text-align:center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="dot"></div>
+        <h1>Portfolio CV — One Page</h1>
+      </div>
+      <div class="pill">
+        <span>متاح للعمل في السعودية</span>
+        <span style="width:6px;height:6px;border-radius:50%;background:var(--good);display:inline-block"></span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- LEFT -->
+      <aside class="card left">
+        <div class="avatar">
+          <div style="text-align:center">
+            <div style="font-weight:800;font-size:16px">مساحة الصورة</div>
+            <small>ضع صورتك هنا لاحقاً</small>
+          </div>
+        </div>
+
+        <div class="name">محمد</div>
+        <p class="role">مصمم جرافيك + مونتير فيديوهات إعلانية | 7 سنوات خبرة</p>
+
+        <div class="meta">
+          <div class="tag">Branding</div>
+          <div class="tag">Social Ads</div>
+          <div class="tag">Motion</div>
+          <div class="tag">E-commerce</div>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="mailto:you@email.com">راسلني على الإيميل</a>
+          <a class="btn" href="https://wa.me/966500000000" target="_blank" rel="noopener">واتساب مباشر</a>
+          <a class="btn" href="./Mohammed-CV.pdf" target="_blank" rel="noopener">تحميل CV PDF</a>
+        </div>
+
+        <div class="links">
+          <div class="linkRow">
+            <b>Portfolio</b>
+            <a href="https://your-portfolio-link.com" target="_blank" rel="noopener"><span>فتح</span></a>
+          </div>
+          <div class="linkRow">
+            <b>Behance</b>
+            <a href="https://behance.net/yourname" target="_blank" rel="noopener"><span>فتح</span></a>
+          </div>
+          <div class="linkRow">
+            <b>LinkedIn</b>
+            <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener"><span>فتح</span></a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT -->
+      <main class="card right">
+        <section class="section">
+          <div class="headline">
+            <h3>Creative Profile</h3>
+            <div class="pill">آخر تحديث: <b style="color:rgba(255,255,255,.92)">مارس 2026</b></div>
+          </div>
+          <p class="sub">
+            أنا مصمم جرافيك ومونتير فيديوهات إعلانية بخبرة 7 سنوات. أركز على صناعة إعلانات قصيرة قوية، هوية بصرية ثابتة،
+            وتصميم محتوى سوشيال يبيع فعلاً — بتفكير وكالة إبداعية مش مجرد “تصميم”.
+          </p>
+
+          <div class="kpis">
+            <div class="kpi"><b>7+</b><span>سنوات خبرة</span></div>
+            <div class="kpi"><b>+200</b><span>تصميم/فيديو إعلاني</span></div>
+            <div class="kpi"><b>متعدد</b><span>قطاعات: بصريات، تمويل، متاجر</span></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>أماكن العمل والخبرة</h2>
+          <div class="cols">
+            <div class="item">
+              <div class="row">
+                <h4>ZIAR Optics — مصمم جرافيك ومونتير</h4>
+                <div class="when">2020 — الآن</div>
+              </div>
+              <p>
+                تصميم إعلانات عدسات ونظارات، بنرات، ستوريز يومية، مونتاج ريلز، وتحسين شكل المنتج بصرياً بأسلوب عالمي.
+              </p>
+              <div class="badges">
+                <span class="badge">Instagram/Snapchat</span>
+                <span class="badge">Product Ads</span>
+                <span class="badge">Brand Consistency</span>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="row">
+                <h4>مشاريع مستقلة — تصميم وإعلانات</h4>
+                <div class="when">2017 — 2020</div>
+              </div>
+              <p>
+                تنفيذ هويات بصرية، تصميم حملات، مونتاج فيديوهات ترويجية، ومواد تسويقية لمشاريع متنوعة.
+              </p>
+              <div class="badges">
+                <span class="badge">Branding</span>
+                <span class="badge">Motion</span>
+                <span class="badge">Ads Creative</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>المهارات</h2>
+          <div class="cols">
+            <div class="item">
+              <div class="row"><h4>Adobe Photoshop</h4><div class="when">متقدم</div></div>
+              <div class="progress"><div class="bar" style="--w:92%"></div></div>
+              <p>تصميم إعلانات، معالجة صور منتجات، موكاب، دمج احترافي.</p>
+            </div>
+            <div class="item">
+              <div class="row"><h4>Adobe Premiere Pro</h4><div class="when">متقدم</div></div>
+              <div class="progress"><div class="bar" style="--w:88%"></div></div>
+              <p>مونتاج ريلز/إعلانات قصيرة، إيقاع سريع، إخراج سوشيال.</p>
+            </div>
+            <div class="item">
+              <div class="row"><h4>After Effects</h4><div class="when">جيد جدًا</div></div>
+              <div class="progress"><div class="bar" style="--w:80%"></div></div>
+              <p>موشن بسيط واحترافي، أنيميشن نصوص، انتقالات نظيفة.</p>
+            </div>
+            <div class="item">
+              <div class="row"><h4>Illustrator</h4><div class="when">جيد جدًا</div></div>
+              <div class="progress"><div class="bar" style="--w:78%"></div></div>
+              <p>شعارات، أيقونات، عناصر فيكتور، تايبوجرافي عربي.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>مشاريع مختارة</h2>
+          <div class="projects">
+            <div class="item">
+              <div class="projTop">
+                <h4>حملة عدسات متعددة البؤر</h4>
+                <a href="https://your-link.com/project1" target="_blank" rel="noopener">عرض المشروع</a>
+              </div>
+              <p>إخراج فكرة الإعلان + تصميم لقطات + نسخة نصية مختصرة + تسليم سوشيال.</p>
+              <div class="badges">
+                <span class="badge">Ad Creative</span>
+                <span class="badge">Short-form</span>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="projTop">
+                <h4>هوية بصرية لمتجر</h4>
+                <a href="https://your-link.com/project2" target="_blank" rel="noopener">عرض المشروع</a>
+              </div>
+              <p>لوغو + ألوان + دليل بسيط + تطبيقات سوشيال.</p>
+              <div class="badges">
+                <span class="badge">Branding</span>
+                <span class="badge">Guidelines</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>معلومات سريعة</h2>
+          <div class="cols">
+            <div class="item">
+              <div class="row"><h4>الموقع</h4><div class="when">السعودية</div></div>
+              <p>جاهز للمقابلات + التوظيف فورًا حسب الحاجة.</p>
+            </div>
+            <div class="item">
+              <div class="row"><h4>اللغة</h4><div class="when">عربي / English</div></div>
+              <p>كتابة إعلانية بسيطة، وصياغة وصف منتجات.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          © <span id="y"></span> — صفحة CV تفاعلية | جاهزة للإرسال كرابط
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
